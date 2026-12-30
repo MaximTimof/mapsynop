@@ -23,8 +23,8 @@
 Скрипт использует только базовые функции R (`base` и `utils`), установка дополнительных пакетов не требуется:
 
 ```bash
-git clone https://github.com<ваш-ник>/<название-репозитория>.git
-cd <название-репозитория>
+git clone https://github.com/MaximTimof/mapsynop.git
+cd mapsynop
 Rscript download.R
 ```
 
